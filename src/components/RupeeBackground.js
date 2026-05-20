@@ -11,7 +11,11 @@ export default function RupeeBackground() {
           alt=""
           className="rupee-bg-image"
           aria-hidden="true"
-          onError={() => setUseImg(false)}
+          onError={(e) => {
+            if (e.currentTarget.src.includes("rupee-3d")) {
+              e.currentTarget.src = "/rupee.svg";
+            } else setUseImg(false);
+          }}
         />
       ) : (
         <div className="rupee-bg-image rupee-symbol-3d" aria-hidden="true">

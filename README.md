@@ -12,12 +12,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000)
 
-## Deploy (Vercel)
+## Deploy publicly (anyone can access)
 
-1. Push folder to GitHub
-2. Import on [vercel.com](https://vercel.com)
-3. Framework: **Next.js** — root: `ExpenseTracker`
-4. Deploy
+**Full steps:** see [DEPLOY.md](./DEPLOY.md)
+
+1. Push to GitHub (`git push`)
+2. Import repo on [vercel.com/new](https://vercel.com/new) → Deploy
+3. Share your `*.vercel.app` URL
+
+Git is ready: initial commit on branch `main`.
 
 ## Features
 
